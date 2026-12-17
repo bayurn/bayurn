@@ -54,11 +54,20 @@ Currently, I'm expanding into **React Native and Expo** while continuing to stre
 
 ## 🚀 What I'm Building
 
-### 🌌 Astrofan
+### 📱 [Kalaru](https://github.com/bayurn/kalaru-mobile-app)
 
-A **React Native / Expo** mobile project exploring personalized experiences around fandom, productivity, and everyday life.
+**Kalaru** (*Kala & Ruang* — *“Your time, your space.”*) is an offline-first personal productivity app built to help people organize their time and personalize their digital space.
 
-> React Native · Expo · TypeScript
+The MVP brings everyday essentials into one mobile experience:
+
+- **Planner** — a unified daily view for scheduled tasks and reminders.
+- **Tasks & Reminders** — manage things to do and local notifications.
+- **Notes** — capture and organize quick thoughts.
+- **Personalization** — light/dark themes, profile customization, dual-timezone clock, daily motivation, and a customizable fandom widget.
+
+Built with **React Native, Expo, Expo Router, and TypeScript**. User data is stored locally, so the core experience works without an account or backend.
+
+> MVP v1.0.0 · Offline-first · React Native · Expo · TypeScript
 
 ### 📄 e-Legalisir
 
@@ -73,9 +82,9 @@ A web application developed as my **academic capstone project**, focused on digi
 ## 🎯 Current Focus
 
 - ⚛️ Deepening **React, TypeScript, and Next.js**
-- 📱 Learning **React Native & Expo**
+- 📱 Building mobile applications with **React Native & Expo**
 - 🧱 Improving frontend architecture and scalability
-- ✨ Building better user experiences through personal projects
+- ✨ Developing and iterating on **Kalaru**
 - 🌏 Preparing for future opportunities in software engineering
 
 ---
