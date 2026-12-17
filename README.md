@@ -40,9 +40,12 @@ Currently, I'm expanding into **React Native and Expo** while continuing to stre
 
 ### Mobile
 
-<img src="https://skillicons.dev/icons?i=react,expo" alt="React Native and Expo" />
+<img src="https://skillicons.dev/icons?i=react,typescript" alt="React Native and TypeScript" />
 
-<sub>React Native · Expo</sub>
+<br />
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+
+<sub>React Native · Expo · TypeScript</sub>
 
 ### Backend & Tools
 
