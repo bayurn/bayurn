@@ -22,11 +22,11 @@ Building web experiences with a focus on **clean interfaces, maintainable code, 
 
 ## 👨🏻‍💻 About Me
 
-I'm a **Frontend Developer with 5+ years of experience**, primarily working with React, TypeScript, and Next.js.
+I'm a **Frontend Developer with 5+ years of experience** building and maintaining web applications, primarily with React, TypeScript, and Next.js.
 
-I enjoy turning ideas and requirements into interfaces that are **clear, reliable, and easy to maintain**. Outside of professional work, I use personal projects to explore new technologies and deepen my engineering skills.
+My work focuses on turning product requirements into **reliable user experiences**—from reusable UI components and complex interface flows to API integration, form validation, and maintainable frontend architecture.
 
-Currently, I'm expanding into **React Native and Expo** while continuing to strengthen my frontend architecture and product development skills.
+I also enjoy building products independently to explore ideas beyond my day-to-day work. Recently, I've been expanding into **React Native and Expo** through Kalaru, an offline-first personal productivity app that I'm building from the ground up.
 
 ---
 
@@ -61,12 +61,12 @@ Currently, I'm expanding into **React Native and Expo** while continuing to stre
 
 **Kalaru** (*Kala & Ruang* — *“Your time, your space.”*) is an offline-first personal productivity app built to help people organize their time and personalize their digital space.
 
-The MVP brings everyday essentials into one mobile experience:
+The app brings everyday essentials into one mobile experience:
 
-- **Planner** — a unified daily view for scheduled tasks and reminders.
-- **Tasks & Reminders** — manage things to do and local notifications.
-- **Notes** — capture and organize quick thoughts.
-- **Personalization** — light/dark themes, profile customization, dual-timezone clock, daily motivation, and a customizable fandom widget.
+- **Home** — a personal dashboard with a greeting, dual-timezone clock, daily motivation, quick actions, and today's planner.
+- **Planner** — organize daily tasks and reminders in a calendar-based view.
+- **Notes** — capture and browse personal notes.
+- **Profile** — manage profile details, themes, and app customization.
 
 Built with **React Native, Expo, Expo Router, and TypeScript**. User data is stored locally, so the core experience works without an account or backend.
 
